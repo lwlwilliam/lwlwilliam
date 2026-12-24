@@ -10,23 +10,23 @@
 <text class="lang" x="24" y="92">Go</text>
 <text class="pct" x="496" y="92" text-anchor="end">65.1%</text>
 <rect class="track" x="24" y="101" width="472" height="8" rx="4"/>
-<rect x="24" y="101" width="307.37" height="8" rx="4" fill="#00add8"/>
+<rect x="24" y="101" width="307.06" height="8" rx="4" fill="#00add8"/>
 <text class="lang" x="24" y="128">JavaScript</text>
-<text class="pct" x="496" y="128" text-anchor="end">19.0%</text>
+<text class="pct" x="496" y="128" text-anchor="end">19.1%</text>
 <rect class="track" x="24" y="137" width="472" height="8" rx="4"/>
-<rect x="24" y="137" width="89.89" height="8" rx="4" fill="#f1e05a"/>
+<rect x="24" y="137" width="90.28" height="8" rx="4" fill="#f1e05a"/>
 <text class="lang" x="24" y="164">PHP</text>
 <text class="pct" x="496" y="164" text-anchor="end">7.8%</text>
 <rect class="track" x="24" y="173" width="472" height="8" rx="4"/>
-<rect x="24" y="173" width="36.70" height="8" rx="4" fill="#4f5d95"/>
+<rect x="24" y="173" width="36.66" height="8" rx="4" fill="#4f5d95"/>
 <text class="lang" x="24" y="200">C</text>
 <text class="pct" x="496" y="200" text-anchor="end">3.6%</text>
 <rect class="track" x="24" y="209" width="472" height="8" rx="4"/>
-<rect x="24" y="209" width="17.18" height="8" rx="4" fill="#555555"/>
+<rect x="24" y="209" width="17.16" height="8" rx="4" fill="#555555"/>
 <text class="lang" x="24" y="236">C++</text>
 <text class="pct" x="496" y="236" text-anchor="end">3.2%</text>
 <rect class="track" x="24" y="245" width="472" height="8" rx="4"/>
-<rect x="24" y="245" width="14.90" height="8" rx="4" fill="#f34b7d"/>
+<rect x="24" y="245" width="14.88" height="8" rx="4" fill="#f34b7d"/>
 <text class="lang" x="24" y="272">Python</text>
 <text class="pct" x="496" y="272" text-anchor="end">0.5%</text>
 <rect class="track" x="24" y="281" width="472" height="8" rx="4"/>
